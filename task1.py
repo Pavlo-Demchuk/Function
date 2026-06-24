@@ -9,3 +9,6 @@ def profit(revenue: float, fixed_costs: float, tax_rate = 18):
 data = [[15000, 10000],[10000, 7000], [30000, 40000], [5000, 7000]]
 for month in data:
     print(profit(month[0], month[1], 18))
+
+
+
